@@ -1,0 +1,307 @@
+[
+  {
+    "query": "i cannot login to my online banking account",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Ensure that your keyboard language is correct and Caps Lock is off. 2) If you have entered your password incorrectly multiple times, your account may be temporarily locked; please wait 15 minutes before trying again. 3) If you still cannot log in, please reset your password using the password reset option.\",\n  \"reason\": \"The issue matches the known problem of login failure due to invalid credentials or account lock as per KB-001 and KB-003, and the recommended steps are clearly outlined.\"\n}",
+    "decision": "answer"
+  },
+  {
+    "query": "i cannot log into my online banking",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your online banking login issue: 1) Ensure you are entering the correct password and check that Caps Lock is off. 2) If you have forgotten your password or suspect it may have expired, please reset your password. 3) If you have made multiple failed login attempts, your account may be temporarily locked; in that case, please wait 15 minutes before trying again. If you still cannot log in after these steps, please contact support for further assistance.\",\n  \"reason\": \"The issue matches the known problem of login failure due to incorrect credentials, keyboard issues, or account lock. The recommended steps are clearly outlined in the knowledge base KB-001 and KB-003.\"\n}",
+    "decision": "answer"
+  },
+  {
+    "query": "Customer cannot log into online banking.",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please ask the customer to reset their password first. Also, verify that the Caps Lock key is not enabled and the keyboard language is correct. If the account is temporarily locked due to multiple failed attempts, advise the customer to wait for 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001 for online banking login failure, which has clear steps to resolve.\"\n}"
+  },
+  {
+    "query": "in cannot log into my online banking account\n",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language and Caps Lock key are set correctly to avoid typing errors. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again. If you still cannot log in after these steps, please contact support for further assistance.\",\n  \"reason\": \"The problem matches the known issue of online banking login failure with clear resolutions available in the knowledge base.\"\n}"
+  },
+  {
+    "query": "i see the Error message at logging : \"Invalid credentials\"\n",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"The error message 'Invalid credentials' usually indicates that the password entered is incorrect, the Caps Lock key might be on, or the password has expired. Please try resetting your password, verify that your keyboard language and Caps Lock are correct, and if your account is temporarily locked due to multiple failed attempts, wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001, which provides clear steps to resolve 'Invalid credentials' errors.\"\n}"
+  },
+  {
+    "query": "i have a problem with the application screen\n",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The user reports a problem with the application screen, but the issue is not detailed and does not match any specific problem in the knowledge base.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking account\n",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your keyboard language is correct and Caps Lock is off. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches common login failure issues that can be resolved by password reset, checking keyboard settings, or waiting if the account is locked.\"\n}\n```"
+  },
+  {
+    "query": "i cannot see how to fix the screen dimension\n",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue with fixing screen dimension is not covered in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online  banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Ensure you are entering the correct password and check that Caps Lock is off. 2) If you have forgotten your password or suspect it has expired, please reset your password. 3) If you have made multiple failed login attempts, your account may be temporarily locked; in that case, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches the known issue of login failure due to incorrect credentials, keyboard issues, or temporary account lock, which can be resolved by password reset, verifying keyboard settings, or waiting.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language is correct and that Caps Lock is not enabled. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001 for login failure, and the recommended steps provide a clear, low-risk solution.\"\n}"
+  },
+  {
+    "query": "i cannot see the screen size",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'cannot see the screen size' is not covered by any known problems or resolutions in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "i cannot see the screen size \n",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'cannot see the screen size' is not covered by any known problems or resolutions in the knowledge base.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking account",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your keyboard language is correct and Caps Lock is off. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches common login failure issues that can be resolved by password reset, checking keyboard settings, or waiting if the account is locked.\"\n}\n```"
+  },
+  {
+    "query": "the screen size is not available",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'screen size is not available' is not covered in the provided knowledge base, so there is no clear solution to offer.\"\n}"
+  },
+  {
+    "query": "i cannot lo into my online banking account ",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Ensure you are entering the correct password and check that Caps Lock is not enabled on your keyboard. 2) If you have forgotten your password or it may have expired, please reset your password. 3) If you have attempted to log in multiple times unsuccessfully, your account may be temporarily locked; in this case, please wait 15 minutes before trying again. If you still cannot log in after these steps, please contact support for further assistance.\",\n  \"reason\": \"The issue matches known login failure problems with clear troubleshooting steps in the knowledge base.\"\n}"
+  },
+  {
+    "query": "the screen size is not visible",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'screen size is not visible' is not covered in the provided knowledge base, so no solution can be given at L0 level.\"\n}"
+  },
+  {
+    "query": "screen size is not visible ",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'screen size is not visible' is not covered in the provided knowledge base, so there is no clear solution to offer.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking account",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your keyboard language is correct and Caps Lock is off. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches common login failure issues that can be resolved by password reset, checking keyboard settings, or waiting if the account is locked.\"\n}\n```"
+  },
+  {
+    "query": "the cpu is not available",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'the cpu is not available' is not covered in the provided knowledge base, so there is no clear solution to offer at L0 level.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language is correct and that Caps Lock is not enabled. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001 for login failure, and the recommended steps provide a clear, low-risk solution.\"\n}"
+  },
+  {
+    "query": "the screens display no size parameter",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'screens display no size parameter' is not covered in the provided knowledge base, so no solution can be given at L0 level.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language is correct and that Caps Lock is not enabled. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001 for login failure, and the recommended steps provide a clear, low-risk solution.\"\n}"
+  },
+  {
+    "query": "there are no screenshots",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"User query 'there are no screenshots' does not match any known problem or resolution in the knowledge base.\"\n}"
+  },
+  {
+    "query": "not able to log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your Caps Lock is on or if your keyboard layout is correct. If your account is temporarily locked due to multiple failed attempts, please wait for 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001 symptoms and resolution steps for login failure.\"\n}"
+  },
+  {
+    "query": "the screen size is not available",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'screen size is not available' is not covered in the provided knowledge base, so there is no clear solution to offer.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language is correct and that Caps Lock is not enabled. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches KB-001 for login failure, and the recommended steps provide a clear, low-risk solution.\"\n}"
+  },
+  {
+    "query": "the ressources related to the screen are not available",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'the resources related to the screen are not available' is not covered by any problem or resolution in the knowledge base.\"\n}"
+  },
+  {
+    "query": "i can't log into my online bank account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your Caps Lock is on or if your keyboard layout is correct. If your account is temporarily locked due to multiple failed attempts, please wait for 15 minutes before trying again.\",\n  \"reason\": \"The issue matches common login failure causes and resolutions in KB-001.\"\n}"
+  },
+  {
+    "query": "screen size is not displayed when i connect",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue of 'screen size not displayed when connected' is not covered in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "screen size is not displayed",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue of 'screen size is not displayed' is not covered in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "i am not able to log into my online banking account ",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your Caps Lock is on or if your keyboard layout is correct. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The issue matches common login failure causes such as incorrect password, keyboard issues, or temporary lockout, which can be resolved by password reset and waiting.\"\n}"
+  },
+  {
+    "query": "the dimension metrics are not showed in the screen",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue of 'dimension metrics not showing on the screen' is not covered in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "screen size is not displayed",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue of 'screen size is not displayed' is not covered in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking account",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your keyboard language is correct and Caps Lock is off. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\",\n  \"reason\": \"The problem matches common login failure issues that can be resolved by password reset, checking keyboard settings, or waiting if the account is locked.\"\n}\n```"
+  },
+  {
+    "query": "the application does not show screen size limits",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain any information related to application screen size limits or display issues.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language is correct and that Caps Lock is not enabled. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\"\n}"
+  },
+  {
+    "query": "i cannot log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Reset your password to ensure you have the correct credentials. 2) Check that your keyboard language is correct and that Caps Lock is not enabled. 3) If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\"\n}"
+  },
+  {
+    "query": "my Session Expires Immediately After Login",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Your session expiring immediately after login is likely due to one of the following: browser cookies being disabled, an outdated app version, or network instability. Please try the following steps: enable cookies in your browser settings, clear your browser cache, and if you are using a mobile app, update it to the latest version. If the issue persists after these steps, please let us know.\"\n}"
+  },
+  {
+    "query": "the screen size is not displayed",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to the issue of 'screen size not displayed'.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking account",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your keyboard language is correct and Caps Lock is off. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\"\n}\n```"
+  },
+  {
+    "query": "cannot authenticate via mobile app",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve the mobile app authentication issue: 1) Update the mobile app to the latest version. 2) Restart your device. 3) Reinstall the application. If the problem persists after these steps, please contact support for further assistance.\"\n}\n```"
+  },
+  {
+    "query": "i cannot display the screen size",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'cannot display the screen size' is not covered in the provided knowledge base. There is insufficient information to provide a resolution.\"\n}"
+  },
+  {
+    "query": "the screen size is not displayed correctly",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to screen size display issues.\"\n}"
+  },
+  {
+    "query": "i can log in successfully but logged out immediately",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Since you can log in successfully but are logged out immediately, this matches the issue described in KB-002. Please try the following steps: enable cookies in your browser, clear your browser cache, and if you are using a mobile app, update it to the latest version. If the problem persists after these steps, please let us know.\"\n}\n```"
+  },
+  {
+    "query": "i am not able to see the price of the application metrics",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to viewing the price of application metrics. Escalation to L1 is recommended for further assistance.\"\n}"
+  },
+  {
+    "query": "i am not able to see the price of the application metrics",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to viewing the price of application metrics. Escalation to L1 is recommended for further assistance.\"\n}"
+  },
+  {
+    "query": "i am not able to see the price of the application metrics",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to viewing the price of application metrics. Escalation to L1 is recommended for further assistance.\"\n}"
+  },
+  {
+    "query": "i am not able to see the screen size",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'not able to see the screen size' is not covered in the provided knowledge base, so there is insufficient evidence to provide a resolution.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking account",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your keyboard language is correct and Caps Lock is off. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\"\n}\n```"
+  },
+  {
+    "query": "i am not able to see the price of the onboarding metrics",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to viewing the price of onboarding metrics. This issue requires escalation to L1 support.\"\n}"
+  },
+  {
+    "query": "my account is locked due to repeated failed login attempts",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Your account is temporarily locked due to repeated failed login attempts as a security measure. Please wait for the lock duration to expire before trying again. If you need to regain access sooner, you can follow the account unlock or password reset process. If the lock persists beyond the expected duration, please contact support for further assistance.\"\n}\n```"
+  },
+  {
+    "query": "my screen size is not displayed",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The knowledge base does not contain information related to screen size display issues.\"\n}"
+  },
+  {
+    "query": "i cannot log into online banking.",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"If you cannot log into online banking, please try the following steps: 1) Reset your password to ensure you are using the correct one. 2) Check your keyboard layout and make sure Caps Lock is off. 3) If you have made multiple failed login attempts, your account might be temporarily locked; in this case, please wait 15 minutes before trying again. If you still cannot log in after these steps, please let us know.\"\n}\n```"
+  },
+  {
+    "query": "i log in successfully but logged out immediately",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Since you log in successfully but are logged out immediately, this may be due to browser cookies being disabled, an outdated app version, or network instability. Please try enabling cookies in your browser, clear your browser cache, and if you are using a mobile app, update it to the latest version. If the issue persists after these steps, please contact support again.\"\n}\n```"
+  },
+  {
+    "query": "i cannot display the screen size",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'cannot display the screen size' is not covered in the provided knowledge base. There is insufficient information to provide a resolution.\"\n}"
+  },
+  {
+    "query": "i cannot log into  my online banking",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"If you cannot log into your online banking, please try the following steps: 1) Ensure you are entering the correct password and check that Caps Lock is off and the keyboard language is correct. 2) If you have forgotten your password or it may have expired, reset your password. 3) If you have made multiple failed login attempts, your account may be temporarily locked; please wait 15 minutes before trying again. If you still cannot log in after these steps, please contact support for further assistance.\"\n}\n```"
+  },
+  {
+    "query": "i cannot see the screen size",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'cannot see the screen size' is not covered by any known problems or resolutions in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "i cannot log into my banking online account",
+    "decision": "answer",
+    "response": "```json\n{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try the following steps to resolve your login issue: 1) Ensure you are entering the correct password and check that Caps Lock is not enabled on your keyboard. 2) If you have forgotten your password or it may have expired, please reset your password. 3) If you have made multiple failed login attempts, your account may be temporarily locked; in this case, please wait 15 minutes before trying again. If you still cannot log in after these steps, please let us know.\"\n}\n```"
+  },
+  {
+    "query": "the screen size is not visible\n",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'the screen size is not visible' is not covered in the provided knowledge base.\"\n}"
+  },
+  {
+    "query": "i am not able to log into my online banking account",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Please try resetting your password first. Also, check if your Caps Lock is on or if your keyboard layout is correct. If your account is temporarily locked due to multiple failed attempts, please wait 15 minutes before trying again.\"\n}"
+  },
+  {
+    "query": "the screen size is not visible",
+    "decision": "escalate",
+    "response": "{\n  \"decision\": \"escalate\",\n  \"reason\": \"The issue 'the screen size is not visible' is not covered in the provided knowledge base.\"\n}"
+  }
+]
