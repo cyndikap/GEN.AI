@@ -24,13 +24,17 @@ class L1Agent:
         mcp_status = self.mcp_control.ensure_running()
 
         if mcp_status["status"] == "failed":
+            fallback = self.llm(f"""
+User issue: {user_query}
+
+The diagnostic infrastructure is unavailable. Based on the issue description alone,
+provide a helpful first-level response and recommended next steps.
+Respond in the same language as the user's issue.
+""")
             return {
                 "summary": "Diagnostics unavailable",
-                "technical_analysis": (
-                    "The diagnostic service could not be started automatically. "
-                    "Human technical intervention is required."
-                ),
-                "confidence": 0.2,
+                "technical_analysis": fallback,
+                "confidence": 0.4,
                 "related_logs": [],
                 "mcp_control": mcp_status,
                 "mcp_was_used": False,
@@ -51,7 +55,7 @@ User issue:
 Logs:
 {logs if evidence else "Unavailable"}
 
-Provide diagnosis and next steps.
+Provide diagnosis and next steps. Respond in the same language as the user's issue.
 """
 
         analysis = self.llm(prompt)

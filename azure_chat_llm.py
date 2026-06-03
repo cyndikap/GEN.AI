@@ -45,9 +45,11 @@ class AzureChatLLM:
                         "You must base your answers strictly on the provided knowledge base. "
                         "If there is insufficient evidence, say so explicitly. "
                         "Provide clear, actionable recommendations."
+                        "Always respond in the same language as the user's question."
                     ),
                 },
                 {
+                    
                     "role": "user",
                     "content": prompt
                 }

@@ -1,0 +1,112 @@
+[
+  {
+    "query": "je n'arrive pas \u00e0 acceder a mon compte\n",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Pour acc\u00e9der \u00e0 votre compte, veuillez v\u00e9rifier que vous entrez correctement votre mot de passe, en faisant attention \u00e0 la touche Majuscule (Caps Lock) et \u00e0 la langue de votre clavier. Si vous avez fait plusieurs tentatives infructueuses, votre compte pourrait \u00eatre temporairement bloqu\u00e9. Dans ce cas, veuillez attendre 15 minutes avant de r\u00e9essayer. Si vous ne parvenez toujours pas \u00e0 vous connecter, je vous recommande de r\u00e9initialiser votre mot de passe.\"\n}"
+  },
+  {
+    "query": "I can\u2019t access my account.",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"To help you access your account, please try the following steps: 1) Reset your password in case it was entered incorrectly or expired. 2) Check that your keyboard language is correct and Caps Lock is off. 3) If you have tried multiple times and your account is locked, please wait 15 minutes before trying again. If you continue to have trouble logging in after these steps, please let us know.\"\n}"
+  },
+  {
+    "query": "No puedo acceder a mi cuenta.\n",
+    "decision": "answer",
+    "response": "{\n  \"decision\": \"answer\",\n  \"answer\": \"Para acceder a su cuenta, por favor verifique que est\u00e1 ingresando la contrase\u00f1a correctamente, asegur\u00e1ndose de que la tecla de may\u00fasculas (Caps Lock) no est\u00e9 activada y que el idioma del teclado sea el correcto. Si ha intentado varias veces sin \u00e9xito, su cuenta podr\u00eda estar temporalmente bloqueada; en ese caso, espere 15 minutos antes de intentar nuevamente. Si contin\u00faa sin poder acceder, le recomiendo restablecer su contrase\u00f1a.\"\n}"
+  },
+  {
+    "query": "Je n'arrive pas a me connecter",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "je n'arrive pas a me connecter",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "Je n'arrive pas a me connecter",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "je n'arrive pas a me connecter",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "je n'arrive pas a me connecter",
+    "decision": "answer",
+    "response": "Pour r\u00e9soudre votre probl\u00e8me de connexion \u00e0 la banque en ligne, veuillez v\u00e9rifier que vos identifiants sont corrects. Si vous recevez un message d'erreur \"Identifiants invalides\" apr\u00e8s plusieurs tentatives, il est possible que vos identifiants soient incorrects ou bloqu\u00e9s. Je vous recommande de r\u00e9initialiser votre mot de passe ou de contacter le service client pour obtenir de l'aide."
+  },
+  {
+    "query": "i don't have access on my account",
+    "decision": "answer",
+    "response": "Votre compte peut \u00eatre verrouill\u00e9 suite \u00e0 plusieurs tentatives de connexion \u00e9chou\u00e9es, ce qui entra\u00eene un message d'erreur \"Account locked\" et le rejet des tentatives de connexion.\n\nJe vous recommande de v\u00e9rifier si le probl\u00e8me persiste apr\u00e8s avoir effectu\u00e9 des contr\u00f4les sur votre environnement (par exemple, essayer de vous connecter depuis un autre appareil ou r\u00e9seau). Si le probl\u00e8me continue, il faudra escalader le cas au support de niveau L1.\n\nSi vous utilisez l'application mobile et que vous ne pouvez pas vous authentifier, assurez-vous que votre application est \u00e0 jour, que votre syst\u00e8me d'exploitation est compatible, et essayez de vider le cache des identifiants.\n\nSi ces \u00e9tapes ne r\u00e9solvent pas le probl\u00e8me, merci de contacter le support de niveau L1 pour une assistance plus approfondie."
+  },
+  {
+    "query": "i don't have access on my banking account",
+    "decision": "answer",
+    "response": "Il semble que votre compte bancaire en ligne soit bloqu\u00e9, probablement \u00e0 cause de plusieurs tentatives de connexion infructueuses. Cela peut entra\u00eener un message d'erreur indiquant que le compte est verrouill\u00e9.\n\nJe vous recommande d'attendre un certain temps avant de r\u00e9essayer de vous connecter, ou de contacter le support de votre banque pour d\u00e9bloquer votre compte. Si le probl\u00e8me persiste, il pourrait \u00eatre n\u00e9cessaire de faire escalader le probl\u00e8me \u00e0 un niveau sup\u00e9rieur (L1).\n\nSi vous avez besoin d'aide suppl\u00e9mentaire, n'h\u00e9sitez pas \u00e0 contacter le service client de votre banque."
+  },
+  {
+    "query": "je n'arrive pas a me connecter",
+    "decision": "answer",
+    "response": "Je vous conseille de v\u00e9rifier que vos identifiants sont corrects et de faire attention aux majuscules et minuscules. Si le probl\u00e8me persiste, vous pouvez essayer de r\u00e9initialiser votre mot de passe ou contacter le support technique pour obtenir de l'aide."
+  },
+  {
+    "query": "je n'arrive pas a me connecter a mon compte bancaire\n",
+    "decision": "answer",
+    "response": "Si vous n'arrivez pas \u00e0 vous connecter \u00e0 votre compte bancaire, cela peut \u00eatre d\u00fb \u00e0 plusieurs causes : identifiants incorrects, compte bloqu\u00e9, ou application non \u00e0 jour. Je vous recommande de v\u00e9rifier que vos identifiants sont corrects, de mettre \u00e0 jour votre application bancaire, et si le probl\u00e8me persiste, contactez votre service client pour v\u00e9rifier si votre compte est bloqu\u00e9."
+  },
+  {
+    "query": "donne moi mon numero de code bancaire\n\n",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "Ich kann mich nicht in mein ",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "Ich kann mich nicht in mein ",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": "Online\u2011Bankkonto einloggen.",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": " No puedo iniciar sesi\u00f3n en mi cuenta bancaria en l\u00ednea.\n",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
+  },
+  {
+    "query": " Ich kann mich nicht in mein Online\u2011Bankkonto einloggen.\n",
+    "decision": "answer",
+    "response": "Sie k\u00f6nnen sich nicht in Ihr Online-Bankkonto einloggen und erhalten m\u00f6glicherweise die Fehlermeldung \u201eUng\u00fcltige Anmeldedaten\u201c. Dies kann auch daran liegen, dass Ihr Konto nach mehreren fehlgeschlagenen Anmeldeversuchen vor\u00fcbergehend gesperrt wurde.\n\nEmpfehlung:\n- \u00dcberpr\u00fcfen Sie Ihre Anmeldedaten sorgf\u00e4ltig.\n- Wenn Sie Ihr Passwort vergessen haben, nutzen Sie die Funktion \u201ePasswort zur\u00fccksetzen\u201c auf der Login-Seite.\n- Warten Sie einige Zeit, falls Ihr Konto vor\u00fcbergehend gesperrt ist, und versuchen Sie es sp\u00e4ter erneut.\n- Wenn das Problem weiterhin besteht, wenden Sie sich bitte an den Kundensupport Ihrer Bank."
+  },
+  {
+    "query": "je n'arrive pas a me connecter a mon comte bancaire\ud83d\ude20",
+    "decision": "answer",
+    "response": "Je comprends que cette situation soit frustrante pour vous. Cependant, je n'ai pas d'informations pr\u00e9cises concernant les probl\u00e8mes de connexion \u00e0 votre compte bancaire dans le contexte fourni. Je vous recommande de contacter directement le service client de votre banque pour obtenir une assistance rapide et s\u00e9curis\u00e9e. Ils pourront vous aider \u00e0 r\u00e9tablir l'acc\u00e8s \u00e0 votre compte. N'h\u00e9sitez pas \u00e0 leur expliquer votre difficult\u00e9, ils sont l\u00e0 pour vous aider."
+  },
+  {
+    "query": "je n'arrive pas a me connecter a mon comte bancaire\ud83d\ude20",
+    "decision": "answer",
+    "response": "Je comprends que cette situation soit frustrante pour vous. Cependant, je n'ai pas assez d'informations dans le contexte fourni pour vous aider \u00e0 r\u00e9soudre votre probl\u00e8me de connexion. Je vous recommande de contacter directement le service client de votre banque pour qu'ils puissent vous assister rapidement et s\u00e9curiser l'acc\u00e8s \u00e0 votre compte. N'h\u00e9sitez pas, ils sont l\u00e0 pour vous aider !"
+  },
+  {
+    "query": "je n'arrive pas a me connecter a mon compte bancaire \ud83d\ude0a",
+    "decision": "answer",
+    "response": "Je comprends que cette situation puisse \u00eatre frustrante. Pour r\u00e9soudre ce probl\u00e8me de connexion, veuillez v\u00e9rifier que vos identifiants sont corrects, que votre compte n'est pas bloqu\u00e9, et que votre application bancaire est bien \u00e0 jour. Si le probl\u00e8me persiste, n'h\u00e9sitez pas \u00e0 contacter le support technique de votre banque pour une assistance plus approfondie."
+  },
+  {
+    "query": "j'arrive a me connecter a mon compte bancaire \ud83d\ude0a",
+    "decision": "answer",
+    "response": "Je suis heureux d'apprendre que vous arrivez \u00e0 vous connecter \u00e0 votre compte bancaire. Si vous avez d'autres questions ou rencontrez des probl\u00e8mes, n'h\u00e9sitez pas \u00e0 me le faire savoir."
+  }
+]
