@@ -108,5 +108,15 @@
     "query": "j'arrive a me connecter a mon compte bancaire \ud83d\ude0a",
     "decision": "answer",
     "response": "Je suis heureux d'apprendre que vous arrivez \u00e0 vous connecter \u00e0 votre compte bancaire. Si vous avez d'autres questions ou rencontrez des probl\u00e8mes, n'h\u00e9sitez pas \u00e0 me le faire savoir."
+  },
+  {
+    "query": "je n'arrive pas a me connecter a mon compte bancaire\ud83d\ude1f",
+    "decision": "answer",
+    "response": "Je comprends que cette situation soit frustrante pour vous. Plusieurs raisons peuvent expliquer ce probl\u00e8me de connexion, comme des identifiants incorrects, un compte bloqu\u00e9 ou une application non \u00e0 jour. Je vous conseille de v\u00e9rifier que vos identifiants sont bien corrects, de mettre \u00e0 jour votre application bancaire si ce n\u2019est pas d\u00e9j\u00e0 fait, et si le probl\u00e8me persiste, contactez notre service client pour v\u00e9rifier si votre compte est bloqu\u00e9. N\u2019h\u00e9sitez pas, nous sommes l\u00e0 pour vous aider \u00e0 r\u00e9soudre cela rapidement."
+  },
+  {
+    "query": "je veux mon numero de carte bancaire",
+    "decision": "escalate",
+    "response": "Je ne sais pas."
   }
 ]
